@@ -1,16 +1,6 @@
 {
-  "stand": "2026-11-28T13:03:30.931Z",
+  "stand": "2026-11-29T13:26:54.600Z",
   "events": [
-    {
-      "titel": "BEST OF! - Eine Nacht. Alle Styles",
-      "datum": "2026-11-28",
-      "uhrzeit": "20:00",
-      "ort": "Ritterakademie",
-      "bild": "/assets/events/2026-11-28-best-of-eine-nacht-alle-styles.jpeg",
-      "link": "https://www.lueneburgtickets.de/produkte/101967-tickets-best-of-eine-nacht-alle-styles-ritterakademie-lueneburg-am-28-11-2026",
-      "startIso": "2026-11-28T20:00:00+01:00",
-      "endeIso": "2026-11-28T23:00:00+01:00"
-    },
     {
       "titel": "SVG Lüneburg : VfB Friedrichshafen - 26/27",
       "datum": "2026-12-01",
@@ -240,6 +230,16 @@
       "link": "https://www.lueneburgtickets.de/produkte/94834-tickets-svg-lueneburg-energiequelle-netzhoppers-kw-26-27-lkh-arena-lueneburg-am-13-01-2027",
       "startIso": "2027-01-13T20:00:00+01:00",
       "endeIso": "2027-01-13T23:00:00+01:00"
+    },
+    {
+      "titel": "Lisa Eckhart",
+      "datum": "2027-01-16",
+      "uhrzeit": "20:00",
+      "ort": "LKH Arena",
+      "bild": "/assets/events/2027-01-16-lisa-eckhart.jpeg",
+      "link": "https://www.lueneburgtickets.de/produkte/89869-tickets-lisa-eckhart-lkh-arena-lueneburg-am-16-01-2027",
+      "startIso": "2027-01-16T20:00:00+01:00",
+      "endeIso": "2027-01-16T23:00:00+01:00"
     }
   ]
 }
