@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-30T15:32:05.254Z",
+  "stand": "2026-12-01T22:42:01.613Z",
   "events": [
     {
       "titel": "SVG Lüneburg : VfB Friedrichshafen - 26/27",
@@ -48,6 +48,16 @@
       "ort": "Ritterakademie",
       "bild": "/assets/events/2026-12-12-komm-lass-raven.png",
       "link": "https://www.lueneburgtickets.de/produkte/103493-tickets-komm-lass-raven-ritterakademie-lueneburg-am-12-12-2026",
+      "startIso": "2026-12-12T20:00:00+01:00",
+      "endeIso": "2026-12-12T23:00:00+01:00"
+    },
+    {
+      "titel": "KOMM, LASS RAVEN",
+      "datum": "2026-12-12",
+      "uhrzeit": "20:00",
+      "ort": "Ritterakademie",
+      "bild": "/assets/events/2026-12-12-komm-lass-raven.png",
+      "link": "https://www.lueneburgtickets.de/produkte/103819-tickets-komm-lass-raven-ritterakademie-lueneburg-am-12-12-2026",
       "startIso": "2026-12-12T20:00:00+01:00",
       "endeIso": "2026-12-12T23:00:00+01:00"
     },
@@ -230,16 +240,6 @@
       "link": "https://www.lueneburgtickets.de/produkte/94834-tickets-svg-lueneburg-energiequelle-netzhoppers-kw-26-27-lkh-arena-lueneburg-am-13-01-2027",
       "startIso": "2027-01-13T20:00:00+01:00",
       "endeIso": "2027-01-13T23:00:00+01:00"
-    },
-    {
-      "titel": "Lisa Eckhart",
-      "datum": "2027-01-16",
-      "uhrzeit": "20:00",
-      "ort": "LKH Arena",
-      "bild": "/assets/events/2027-01-16-lisa-eckhart.jpeg",
-      "link": "https://www.lueneburgtickets.de/produkte/89869-tickets-lisa-eckhart-lkh-arena-lueneburg-am-16-01-2027",
-      "startIso": "2027-01-16T20:00:00+01:00",
-      "endeIso": "2027-01-16T23:00:00+01:00"
     }
   ]
 }
