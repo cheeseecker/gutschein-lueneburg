@@ -1,16 +1,6 @@
 {
-  "stand": "2026-12-09T17:57:19.810Z",
+  "stand": "2026-12-10T19:44:42.374Z",
   "events": [
-    {
-      "titel": "SVG Lüneburg : VK ČEZ KARLOVARSKO 26/27 // Champions League",
-      "datum": "2026-12-09",
-      "uhrzeit": "20:00",
-      "ort": "LKH Arena",
-      "bild": "/assets/events/2026-12-09-svg-lueneburg-vk-ez-karlovarsko-26-27-champions-le.jpeg",
-      "link": "https://www.lueneburgtickets.de/produkte/101683-tickets-svg-lueneburg-vk-cez-karlovarsko-26-27-champions-league-lkh-arena-lueneburg-am-09-12-2026",
-      "startIso": "2026-12-09T20:00:00+01:00",
-      "endeIso": "2026-12-09T23:00:00+01:00"
-    },
     {
       "titel": "KOMM, LASS RAVEN",
       "datum": "2026-12-12",
@@ -240,6 +230,16 @@
       "link": "https://www.lueneburgtickets.de/produkte/94836-tickets-svg-lueneburg-ft-1844-freiburg-26-27-lkh-arena-lueneburg-am-23-01-2027",
       "startIso": "2027-01-23T20:00:00+01:00",
       "endeIso": "2027-01-23T23:00:00+01:00"
+    },
+    {
+      "titel": "SVG Lüneburg : Guaguas LAS PALMAS  26/27 // Champions League",
+      "datum": "2027-01-27",
+      "uhrzeit": "20:00",
+      "ort": "LKH Arena",
+      "bild": "/assets/events/2027-01-27-svg-lueneburg-guaguas-las-palmas-26-27-champions-l.jpeg",
+      "link": "https://www.lueneburgtickets.de/produkte/101832-tickets-svg-lueneburg-guaguas-las-palmas-26-27-champions-league-lkh-arena-lueneburg-am-27-01-2027",
+      "startIso": "2027-01-27T20:00:00+01:00",
+      "endeIso": "2027-01-27T23:00:00+01:00"
     }
   ]
 }
