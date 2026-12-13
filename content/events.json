@@ -1,26 +1,6 @@
 {
-  "stand": "2026-12-12T19:43:12.732Z",
+  "stand": "2026-12-13T19:08:47.626Z",
   "events": [
-    {
-      "titel": "KOMM, LASS RAVEN",
-      "datum": "2026-12-12",
-      "uhrzeit": "20:00",
-      "ort": "Ritterakademie",
-      "bild": "/assets/events/2026-12-12-komm-lass-raven.png",
-      "link": "https://www.lueneburgtickets.de/produkte/103493-tickets-komm-lass-raven-ritterakademie-lueneburg-am-12-12-2026",
-      "startIso": "2026-12-12T20:00:00+01:00",
-      "endeIso": "2026-12-12T23:00:00+01:00"
-    },
-    {
-      "titel": "KOMM, LASS RAVEN",
-      "datum": "2026-12-12",
-      "uhrzeit": "20:00",
-      "ort": "Ritterakademie",
-      "bild": "/assets/events/2026-12-12-komm-lass-raven.png",
-      "link": "https://www.lueneburgtickets.de/produkte/103819-tickets-komm-lass-raven-ritterakademie-lueneburg-am-12-12-2026",
-      "startIso": "2026-12-12T20:00:00+01:00",
-      "endeIso": "2026-12-12T23:00:00+01:00"
-    },
     {
       "titel": "SVG Lüneburg : Barock Volleys MTV Ludwigsburg - 26/27",
       "datum": "2026-12-13",
@@ -240,6 +220,26 @@
       "link": "https://www.lueneburgtickets.de/produkte/101832-tickets-svg-lueneburg-guaguas-las-palmas-26-27-champions-league-lkh-arena-lueneburg-am-27-01-2027",
       "startIso": "2027-01-27T20:00:00+01:00",
       "endeIso": "2027-01-27T23:00:00+01:00"
+    },
+    {
+      "titel": "Die Schöne und das Biest – Das neue Musical",
+      "datum": "2027-01-30",
+      "uhrzeit": "20:00",
+      "ort": "LKH Arena",
+      "bild": "/assets/events/2027-01-30-die-schoene-und-das-biest-das-neue-musical.jpeg",
+      "link": "https://www.lueneburgtickets.de/produkte/95468-tickets-die-schoene-und-das-biest-das-neue-musical-lkh-arena-lueneburg-am-30-01-2027",
+      "startIso": "2027-01-30T20:00:00+01:00",
+      "endeIso": "2027-01-30T23:00:00+01:00"
+    },
+    {
+      "titel": "BEST OF! - Eine Nacht. Alle Styles",
+      "datum": "2027-01-30",
+      "uhrzeit": "20:00",
+      "ort": "Ritterakademie",
+      "bild": "/assets/events/2027-01-30-best-of-eine-nacht-alle-styles.jpeg",
+      "link": "https://www.lueneburgtickets.de/produkte/100877-tickets-best-of-eine-nacht-alle-styles-ritterakademie-lueneburg-am-30-01-2027",
+      "startIso": "2027-01-30T20:00:00+01:00",
+      "endeIso": "2027-01-30T23:00:00+01:00"
     }
   ]
 }
