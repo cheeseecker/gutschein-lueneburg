@@ -1,36 +1,6 @@
 {
-  "stand": "2026-12-19T10:05:17.095Z",
+  "stand": "2026-12-20T10:11:06.583Z",
   "events": [
-    {
-      "titel": "40UP PARTY - Das Original",
-      "datum": "2026-12-19",
-      "uhrzeit": "20:00",
-      "ort": "Ritterakademie",
-      "bild": "/assets/events/2026-12-19-40up-party-das-original.jpeg",
-      "link": "https://www.lueneburgtickets.de/produkte/96176-tickets-40up-party-das-original-ritterakademie-lueneburg-am-19-12-2026",
-      "startIso": "2026-12-19T20:00:00+01:00",
-      "endeIso": "2026-12-19T23:00:00+01:00"
-    },
-    {
-      "titel": "A CINEMATIC CHRISTMAS",
-      "datum": "2026-12-19",
-      "uhrzeit": "20:00",
-      "ort": "Leuphana Libeskind Auditorium",
-      "bild": "",
-      "link": "https://www.lueneburgtickets.de/produkte/99219-tickets-a-cinematic-christmas-leuphana-libeskind-auditorium-lueneburg-am-19-12-2026",
-      "startIso": "2026-12-19T20:00:00+01:00",
-      "endeIso": "2026-12-19T23:00:00+01:00"
-    },
-    {
-      "titel": "CINDY AUS MARZAHN",
-      "datum": "2026-12-19",
-      "uhrzeit": "20:00",
-      "ort": "LKH Arena",
-      "bild": "/assets/events/2026-12-19-cindy-aus-marzahn.jpeg",
-      "link": "https://www.lueneburgtickets.de/produkte/99334-tickets-cindy-aus-marzahn-lkh-arena-lueneburg-am-19-12-2026",
-      "startIso": "2026-12-19T20:00:00+01:00",
-      "endeIso": "2026-12-19T23:00:00+01:00"
-    },
     {
       "titel": "SVG Lüneburg : BERLIN RECYCLING Volleys - 26/27",
       "datum": "2026-12-23",
@@ -48,6 +18,16 @@
       "ort": "Ritterakademie",
       "bild": "/assets/events/2026-12-24-holy-night.jpeg",
       "link": "https://www.lueneburgtickets.de/produkte/101110-tickets-holy-night-ritterakademie-lueneburg-am-24-12-2026",
+      "startIso": "2026-12-24T20:00:00+01:00",
+      "endeIso": "2026-12-24T23:00:00+01:00"
+    },
+    {
+      "titel": "Holy Night (Späteinlass)",
+      "datum": "2026-12-24",
+      "uhrzeit": "20:00",
+      "ort": "Ritterakademie",
+      "bild": "/assets/events/2026-12-24-holy-night-spaeteinlass.png",
+      "link": "https://www.lueneburgtickets.de/produkte/104502-tickets-holy-night-spaeteinlass-ritterakademie-lueneburg-am-24-12-2026",
       "startIso": "2026-12-24T20:00:00+01:00",
       "endeIso": "2026-12-24T23:00:00+01:00"
     },
@@ -240,6 +220,26 @@
       "link": "https://www.lueneburgtickets.de/produkte/94821-tickets-der-herr-der-ringe-der-hobbit-das-konzert-lkh-arena-lueneburg-am-31-01-2027",
       "startIso": "2027-01-31T20:00:00+01:00",
       "endeIso": "2027-01-31T23:00:00+01:00"
+    },
+    {
+      "titel": "SVG Lüneburg : cerebricks Volley GOATS Mitteldt. 26/27",
+      "datum": "2027-02-02",
+      "uhrzeit": "20:00",
+      "ort": "LKH Arena",
+      "bild": "/assets/events/2027-02-02-svg-lueneburg-cerebricks-volley-goats-mitteldt-26-.jpeg",
+      "link": "https://www.lueneburgtickets.de/produkte/94837-tickets-svg-lueneburg-cerebricks-volley-goats-mitteldt-26-27-lkh-arena-lueneburg-am-02-02-2027",
+      "startIso": "2027-02-02T20:00:00+01:00",
+      "endeIso": "2027-02-02T23:00:00+01:00"
+    },
+    {
+      "titel": "40UP PARTY - Das Original",
+      "datum": "2027-02-06",
+      "uhrzeit": "20:00",
+      "ort": "Ritterakademie",
+      "bild": "/assets/events/2027-02-06-40up-party-das-original.jpeg",
+      "link": "https://www.lueneburgtickets.de/produkte/100784-tickets-40up-party-das-original-ritterakademie-lueneburg-am-06-02-2027",
+      "startIso": "2027-02-06T20:00:00+01:00",
+      "endeIso": "2027-02-06T23:00:00+01:00"
     }
   ]
 }
