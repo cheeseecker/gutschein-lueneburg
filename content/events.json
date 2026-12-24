@@ -1,16 +1,6 @@
 {
-  "stand": "2026-12-23T11:31:36.925Z",
+  "stand": "2026-12-24T11:32:26.640Z",
   "events": [
-    {
-      "titel": "SVG Lüneburg : BERLIN RECYCLING Volleys - 26/27",
-      "datum": "2026-12-23",
-      "uhrzeit": "20:00",
-      "ort": "LKH Arena",
-      "bild": "/assets/events/2026-12-23-svg-lueneburg-berlin-recycling-volleys-26-27.jpeg",
-      "link": "https://www.lueneburgtickets.de/produkte/94829-tickets-svg-lueneburg-berlin-recycling-volleys-26-27-lkh-arena-lueneburg-am-23-12-2026",
-      "startIso": "2026-12-23T20:00:00+01:00",
-      "endeIso": "2026-12-23T23:00:00+01:00"
-    },
     {
       "titel": "Holy Night",
       "datum": "2026-12-24",
@@ -238,6 +228,16 @@
       "ort": "Ritterakademie",
       "bild": "/assets/events/2027-02-06-40up-party-das-original.jpeg",
       "link": "https://www.lueneburgtickets.de/produkte/100784-tickets-40up-party-das-original-ritterakademie-lueneburg-am-06-02-2027",
+      "startIso": "2027-02-06T20:00:00+01:00",
+      "endeIso": "2027-02-06T23:00:00+01:00"
+    },
+    {
+      "titel": "Grand Open League 2027",
+      "datum": "2027-02-06",
+      "uhrzeit": "20:00",
+      "ort": "LKH Arena",
+      "bild": "/assets/events/2027-02-06-grand-open-league-2027.png",
+      "link": "https://www.lueneburgtickets.de/produkte/102900-tickets-grand-open-league-2027-lkh-arena-lueneburg-am-06-02-2027",
       "startIso": "2027-02-06T20:00:00+01:00",
       "endeIso": "2027-02-06T23:00:00+01:00"
     }
