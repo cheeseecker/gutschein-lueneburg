@@ -1,26 +1,6 @@
 {
-  "stand": "2026-12-24T11:32:26.640Z",
+  "stand": "2026-12-25T11:34:48.537Z",
   "events": [
-    {
-      "titel": "Holy Night",
-      "datum": "2026-12-24",
-      "uhrzeit": "20:00",
-      "ort": "Ritterakademie",
-      "bild": "/assets/events/2026-12-24-holy-night.jpeg",
-      "link": "https://www.lueneburgtickets.de/produkte/101110-tickets-holy-night-ritterakademie-lueneburg-am-24-12-2026",
-      "startIso": "2026-12-24T20:00:00+01:00",
-      "endeIso": "2026-12-24T23:00:00+01:00"
-    },
-    {
-      "titel": "Holy Night (Späteinlass)",
-      "datum": "2026-12-24",
-      "uhrzeit": "20:00",
-      "ort": "Ritterakademie",
-      "bild": "/assets/events/2026-12-24-holy-night-spaeteinlass.png",
-      "link": "https://www.lueneburgtickets.de/produkte/104502-tickets-holy-night-spaeteinlass-ritterakademie-lueneburg-am-24-12-2026",
-      "startIso": "2026-12-24T20:00:00+01:00",
-      "endeIso": "2026-12-24T23:00:00+01:00"
-    },
     {
       "titel": "SANTA BABY! - Lüneburgs Weihnachtsparty",
       "datum": "2026-12-25",
@@ -240,6 +220,26 @@
       "link": "https://www.lueneburgtickets.de/produkte/102900-tickets-grand-open-league-2027-lkh-arena-lueneburg-am-06-02-2027",
       "startIso": "2027-02-06T20:00:00+01:00",
       "endeIso": "2027-02-06T23:00:00+01:00"
+    },
+    {
+      "titel": "Hits Don’t Lie – 2000er & 2010er",
+      "datum": "2027-02-13",
+      "uhrzeit": "20:00",
+      "ort": "Ritterakademie",
+      "bild": "/assets/events/2027-02-13-hits-don-t-lie-2000er-2010er.jpeg",
+      "link": "https://www.lueneburgtickets.de/produkte/101590-tickets-hits-don-t-lie-2000er-2010er-ritterakademie-lueneburg-am-13-02-2027",
+      "startIso": "2027-02-13T20:00:00+01:00",
+      "endeIso": "2027-02-13T23:00:00+01:00"
+    },
+    {
+      "titel": "SVG Lüneburg : Aluron CMC Warta ZAWIERCIE  26/27 // Champions League",
+      "datum": "2027-02-17",
+      "uhrzeit": "20:00",
+      "ort": "LKH Arena",
+      "bild": "/assets/events/2027-02-17-svg-lueneburg-aluron-cmc-warta-zawiercie-26-27-cha.jpeg",
+      "link": "https://www.lueneburgtickets.de/produkte/101840-tickets-svg-lueneburg-aluron-cmc-warta-zawiercie-26-27-champions-league-lkh-arena-lueneburg-am-17-02-2027",
+      "startIso": "2027-02-17T20:00:00+01:00",
+      "endeIso": "2027-02-17T23:00:00+01:00"
     }
   ]
 }
