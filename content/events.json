@@ -1,16 +1,6 @@
 {
-  "stand": "2026-12-25T11:34:48.537Z",
+  "stand": "2026-12-26T11:00:14.058Z",
   "events": [
-    {
-      "titel": "SANTA BABY! - Lüneburgs Weihnachtsparty",
-      "datum": "2026-12-25",
-      "uhrzeit": "20:00",
-      "ort": "Ritterakademie",
-      "bild": "/assets/events/2026-12-25-santa-baby-lueneburgs-weihnachtsparty.jpeg",
-      "link": "https://www.lueneburgtickets.de/produkte/100660-tickets-santa-baby-lueneburgs-weihnachtsparty-ritterakademie-lueneburg-am-25-12-2026",
-      "startIso": "2026-12-25T20:00:00+01:00",
-      "endeIso": "2026-12-25T23:00:00+01:00"
-    },
     {
       "titel": "Decades – 80er, 90er & 2000er Party!",
       "datum": "2026-12-26",
@@ -240,6 +230,16 @@
       "link": "https://www.lueneburgtickets.de/produkte/101840-tickets-svg-lueneburg-aluron-cmc-warta-zawiercie-26-27-champions-league-lkh-arena-lueneburg-am-17-02-2027",
       "startIso": "2027-02-17T20:00:00+01:00",
       "endeIso": "2027-02-17T23:00:00+01:00"
+    },
+    {
+      "titel": "80s night",
+      "datum": "2027-02-20",
+      "uhrzeit": "20:00",
+      "ort": "Ritterakademie",
+      "bild": "/assets/events/2027-02-20-80s-night.jpeg",
+      "link": "https://www.lueneburgtickets.de/produkte/100875-tickets-80s-night-ritterakademie-lueneburg-am-20-02-2027",
+      "startIso": "2027-02-20T20:00:00+01:00",
+      "endeIso": "2027-02-20T23:00:00+01:00"
     }
   ]
 }
