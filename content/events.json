@@ -1,16 +1,6 @@
 {
-  "stand": "2026-12-28T13:12:48.178Z",
+  "stand": "2026-12-29T12:37:33.730Z",
   "events": [
-    {
-      "titel": "SVG Lüneburg : WWK Volleys München - 26/27",
-      "datum": "2026-12-28",
-      "uhrzeit": "20:00",
-      "ort": "LKH Arena",
-      "bild": "/assets/events/2026-12-28-svg-lueneburg-wwk-volleys-muenchen-26-27.jpeg",
-      "link": "https://www.lueneburgtickets.de/produkte/94830-tickets-svg-lueneburg-wwk-volleys-muenchen-26-27-lkh-arena-lueneburg-am-28-12-2026",
-      "startIso": "2026-12-28T20:00:00+01:00",
-      "endeIso": "2026-12-28T23:00:00+01:00"
-    },
     {
       "titel": "SVG Lüneburg :  VCO Berlin - 26/27",
       "datum": "2026-12-29",
@@ -240,6 +230,16 @@
       "link": "https://www.lueneburgtickets.de/produkte/94838-tickets-svg-lueneburg-swd-powervolleys-dueren-26-27-lkh-arena-lueneburg-am-21-02-2027",
       "startIso": "2027-02-21T20:00:00+01:00",
       "endeIso": "2027-02-21T23:00:00+01:00"
+    },
+    {
+      "titel": "BEST OF! - Eine Nacht. Alle Styles",
+      "datum": "2027-02-27",
+      "uhrzeit": "20:00",
+      "ort": "Ritterakademie",
+      "bild": "/assets/events/2027-02-27-best-of-eine-nacht-alle-styles.jpeg",
+      "link": "https://www.lueneburgtickets.de/produkte/101592-tickets-best-of-eine-nacht-alle-styles-ritterakademie-lueneburg-am-27-02-2027",
+      "startIso": "2027-02-27T20:00:00+01:00",
+      "endeIso": "2027-02-27T23:00:00+01:00"
     }
   ]
 }
