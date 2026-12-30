@@ -1,16 +1,6 @@
 {
-  "stand": "2026-12-29T12:37:33.730Z",
+  "stand": "2026-12-30T11:55:33.444Z",
   "events": [
-    {
-      "titel": "SVG Lüneburg :  VCO Berlin - 26/27",
-      "datum": "2026-12-29",
-      "uhrzeit": "20:00",
-      "ort": "LKH Arena",
-      "bild": "/assets/events/2026-12-29-svg-lueneburg-vco-berlin-26-27.jpeg",
-      "link": "https://www.lueneburgtickets.de/produkte/94831-tickets-svg-lueneburg-vco-berlin-26-27-lkh-arena-lueneburg-am-29-12-2026",
-      "startIso": "2026-12-29T20:00:00+01:00",
-      "endeIso": "2026-12-29T23:00:00+01:00"
-    },
     {
       "titel": "Silvester in der Ritterakademie",
       "datum": "2026-12-31",
@@ -240,6 +230,16 @@
       "link": "https://www.lueneburgtickets.de/produkte/101592-tickets-best-of-eine-nacht-alle-styles-ritterakademie-lueneburg-am-27-02-2027",
       "startIso": "2027-02-27T20:00:00+01:00",
       "endeIso": "2027-02-27T23:00:00+01:00"
+    },
+    {
+      "titel": "Torsten Sträter",
+      "datum": "2027-03-05",
+      "uhrzeit": "20:00",
+      "ort": "LKH Arena",
+      "bild": "",
+      "link": "https://www.lueneburgtickets.de/produkte/91891-tickets-torsten-straeter-lkh-arena-lueneburg-am-05-03-2027",
+      "startIso": "2027-03-05T20:00:00+01:00",
+      "endeIso": "2027-03-05T23:00:00+01:00"
     }
   ]
 }
