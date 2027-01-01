@@ -1,26 +1,6 @@
 {
-  "stand": "2026-12-31T12:23:19.910Z",
+  "stand": "2027-01-01T12:52:17.939Z",
   "events": [
-    {
-      "titel": "Silvester in der Ritterakademie",
-      "datum": "2026-12-31",
-      "uhrzeit": "20:00",
-      "ort": "Ritterakademie",
-      "bild": "/assets/events/2026-12-31-silvester-in-der-ritterakademie.jpeg",
-      "link": "https://www.lueneburgtickets.de/produkte/91930-tickets-silvester-in-der-ritterakademie-ritterakademie-lueneburg-am-31-12-2026",
-      "startIso": "2026-12-31T20:00:00+01:00",
-      "endeIso": "2026-12-31T23:00:00+01:00"
-    },
-    {
-      "titel": "SVG Lüneburg Dauerkarte 26/27",
-      "datum": "2026-12-31",
-      "uhrzeit": "20:00",
-      "ort": "LKH Arena",
-      "bild": "/assets/events/2026-12-31-svg-lueneburg-dauerkarte-26-27.png",
-      "link": "https://www.lueneburgtickets.de/produkte/94820-tickets-svg-lueneburg-dauerkarte-26-27-lkh-arena",
-      "startIso": "2026-12-31T20:00:00+01:00",
-      "endeIso": "2027-01-02T23:00:00+01:00"
-    },
     {
       "titel": "Silvester (Ab 1:00 Uhr)",
       "datum": "2027-01-01",
@@ -240,6 +220,26 @@
       "link": "https://www.lueneburgtickets.de/produkte/91891-tickets-torsten-straeter-lkh-arena-lueneburg-am-05-03-2027",
       "startIso": "2027-03-05T20:00:00+01:00",
       "endeIso": "2027-03-05T23:00:00+01:00"
+    },
+    {
+      "titel": "Torsten Sträter -  Die Zyklopen von Saint Tropez",
+      "datum": "2027-03-05",
+      "uhrzeit": "20:00",
+      "ort": "Parkplätze bei der LKH Arena",
+      "bild": "",
+      "link": "https://www.lueneburgtickets.de/produkte/91892-tickets-torsten-straeter-die-zyklopen-von-saint-tropez-parkplaetze-bei-der-lkh-arena-lueneburg-am-05-03-2027",
+      "startIso": "2027-03-05T20:00:00+01:00",
+      "endeIso": "2027-03-05T23:00:00+01:00"
+    },
+    {
+      "titel": "POP DIVAS",
+      "datum": "2027-03-06",
+      "uhrzeit": "20:00",
+      "ort": "LKH Arena",
+      "bild": "/assets/events/2027-03-06-pop-divas.jpeg",
+      "link": "https://www.lueneburgtickets.de/produkte/89787-tickets-pop-divas-lkh-arena-lueneburg-am-06-03-2027",
+      "startIso": "2027-03-06T20:00:00+01:00",
+      "endeIso": "2027-03-06T23:00:00+01:00"
     }
   ]
 }
