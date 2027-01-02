@@ -1,16 +1,6 @@
 {
-  "stand": "2027-01-01T12:52:17.939Z",
+  "stand": "2027-01-02T11:31:39.798Z",
   "events": [
-    {
-      "titel": "Silvester (Ab 1:00 Uhr)",
-      "datum": "2027-01-01",
-      "uhrzeit": "20:00",
-      "ort": "Ritterakademie",
-      "bild": "/assets/events/2027-01-01-silvester-ab-1-00-uhr.jpeg",
-      "link": "https://www.lueneburgtickets.de/produkte/103684-tickets-silvester-ab-1-00-uhr-ritterakademie-lueneburg-am-01-01-2027",
-      "startIso": "2027-01-01T20:00:00+01:00",
-      "endeIso": "2027-01-01T23:00:00+01:00"
-    },
     {
       "titel": "Drei Haselnüsse für Aschenbrödel - Das Musical",
       "datum": "2027-01-02",
@@ -238,6 +228,16 @@
       "ort": "LKH Arena",
       "bild": "/assets/events/2027-03-06-pop-divas.jpeg",
       "link": "https://www.lueneburgtickets.de/produkte/89787-tickets-pop-divas-lkh-arena-lueneburg-am-06-03-2027",
+      "startIso": "2027-03-06T20:00:00+01:00",
+      "endeIso": "2027-03-06T23:00:00+01:00"
+    },
+    {
+      "titel": "40UP PARTY - Das Original",
+      "datum": "2027-03-06",
+      "uhrzeit": "20:00",
+      "ort": "Ritterakademie",
+      "bild": "/assets/events/2027-03-06-40up-party-das-original.jpeg",
+      "link": "https://www.lueneburgtickets.de/produkte/100785-tickets-40up-party-das-original-ritterakademie-lueneburg-am-06-03-2027",
       "startIso": "2027-03-06T20:00:00+01:00",
       "endeIso": "2027-03-06T23:00:00+01:00"
     }
